@@ -1,0 +1,10 @@
+streamlit
+yfinance
+torch
+statsmodels
+scikit-learn
+plotly
+pandas
+numpy
+matplotlib
+seaborn
